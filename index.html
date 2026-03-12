@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Управление курсами</h1>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Пользователи</h2>
+                <div id="user-list" class="user-grid"></div>
+            </section>
+
+            <section class="card">
+                <h2>Добавить курс</h2>
+                <div class="form-grid">
+                    <input type="text" id="cTitle" placeholder="Название курса">
+                    <input type="text" id="cDesc" placeholder="Описание">
+                    <button id="addBtn" class="primary-btn">Добавить</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Список курсов</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Курс</th>
+                                <th>Описание</th>
+                                <th>Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody id="course-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
